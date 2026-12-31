@@ -20,7 +20,7 @@ from pydantic import BaseModel, Field
 RSS_URL = "https://www.skysports.com/rss/11667"
 OUTPUT_PATH = Path("data/news.json")
 MAX_ARTICLES = 10
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 REQUEST_TIMEOUT = 15
 ARTICLE_MAX_CHARS = 5000
 
