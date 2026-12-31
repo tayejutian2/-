@@ -1,0 +1,57 @@
+name: Update Man Utd News
+
+on:
+  schedule:
+    # 毎日 日本時間 07:00 (UTC 22:00)
+    - cron: "0 22 * * *"
+    # 毎日 日本時間 21:00 (UTC 12:00)
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: "キャッシュを無視して全記事を再要約する"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-man-u-news
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch and summarize Sky Sports news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FORCE_REFRESH: ${{ inputs.force_refresh || false }}
+        run: python fetch_news.py
+
+      - name: Commit and push updated news.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "No changes in data/news.json. Skipping commit."
+          else
+            git commit -m "chore: update Manchester United news"
+            git push
+          fi
