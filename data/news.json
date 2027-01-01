@@ -1,8 +1,34 @@
 {
-  "updated_at": "2027/01/01 11:20",
+  "updated_at": "2027/01/02 04:24",
   "source": "Sky Sports",
   "source_url": "https://www.skysports.com/rss/11667",
   "articles": [
+    {
+      "title_ja": "ルート・ファン・ニステルローイが語る、マンチェスター・ユナイテッドのトップ6入りへの展望",
+      "tag": "監督会見",
+      "summary_3lines": [
+        "ルート・ファン・ニステルローイがダーツのイベントについて語るとともに、マンチェスター・ユナイテッドの今シーズンの展望について言及した。",
+        "チームの現状と今後の戦い方について見解を示し、シーズン後半戦での上位進出への希望を語っている。",
+        "ファンの間でも注目を集める中、マンチェスター・ユナイテッドのトップ6入りに向けた今後の戦いに注目が集まっている。"
+      ],
+      "details": {
+        "outlook": "シーズン後半戦での巻き返しとトップ6入りに向けた戦いが注目されている。"
+      },
+      "url": "https://www.skysports.com/watch/video/13629198/ruud-van-nistelrooy-talks-darts-and-man-utds-top-six-hopes",
+      "published": "2027/01/02 03:33"
+    },
+    {
+      "title_ja": "マンチェスター・ユナイテッド最新情報：良好な関係がJJ・ガブリエルのレアル移籍を後押し",
+      "tag": "移籍",
+      "summary_3lines": [
+        "マンチェスター・ユナイテッド関連の最新ニュースとしてJJ・ガブリエルのレアル・マドリード移籍が伝えられています。",
+        "両クラブ間の良好な関係が今回の移籍成立に大きく貢献したと報じられています。",
+        "現在ライブブログのシステムが一時的に利用できない状態となっています。"
+      ],
+      "details": {},
+      "url": "https://www.skysports.com/football/live-blog/11667/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2027/01/01 23:02"
+    },
     {
       "title_ja": "マンUの16歳JJ・ガブリエルのレアル移籍の背景と、クラブが失望した理由",
       "tag": "移籍",
@@ -32,16 +58,16 @@
       "published": "2027/01/01 01:14"
     },
     {
-      "title_ja": "マンチェスター・ユナイテッド最新情報：良好な関係がJJ・ガブリエルのレアル移籍を後押し",
-      "tag": "移籍",
+      "title_ja": "プレミアリーグの試合結果予想ゲームが新登場！順位表シミュレーターを楽しもう",
+      "tag": "その他",
       "summary_3lines": [
-        "マンチェスター・ユナイテッド関連の最新ニュースとしてJJ・ガブリエルのレアル・マドリード移籍が伝えられています。",
-        "両クラブ間の良好な関係が今回の移籍成立に大きく貢献したと報じられています。",
-        "現在ライブブログのシステムが一時的に利用できない状態となっています。"
+        "毎週のプレミアリーグの試合結果を予想して楽しむ新しいゲーム機能が公開されました。",
+        "テーブルカリキュレーターを使用して自分だけの予想順位表を作成し、友達と共有することが可能です。",
+        "ブログは現在利用できない状態となっており、後日改めてアクセスするよう案内されています。"
       ],
       "details": {},
-      "url": "https://www.skysports.com/football/live-blog/11667/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "2027/01/01 02:18"
+      "url": "https://www.skysports.com/football/live-blog/11667/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+      "published": "2027/01/01 18:30"
     },
     {
       "title_ja": "ガリー・ネビルがマウリシオ・ポチェッティーノの手腕を称賛！マンチェスター・ユナイテッドの守備が改善",
@@ -112,34 +138,6 @@
       },
       "url": "https://www.skysports.com/football/news/11667/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
       "published": "2026/12/31 08:00"
-    },
-    {
-      "title_ja": "ラッシュフォードとブルーノが得点し、マンチェスター・ユナイテッドがサンダーランドに勝利",
-      "tag": "試合結果",
-      "summary_3lines": [
-        "マーカス・ラッシュフォードとブルーノ・フェルナンデスが得点を記録した。",
-        "マンチェスター・ユナイテッドがサンダーランドとの一戦を制した。",
-        "プレミアリーグの試合ハイライトとして注目を集めた。"
-      ],
-      "details": {},
-      "url": "https://www.skysports.com/watch/video/13628723/man-utd-2-0-sunderland-premier-league-highlights",
-      "published": "2026/12/31 06:29"
-    },
-    {
-      "title_ja": "マンチェスター・ユナイテッドがサンダーランドを下し、今季初の連勝で降格圏からさらに浮上",
-      "tag": "試合結果",
-      "summary_3lines": [
-        "マンチェスター・ユナイテッドはサンダーランドを2-0で破り、今季初となる公式戦連勝で2026年を締めくくった。",
-        "試合開始直後のマーカス・ラッシュフォードの先制点に加え、ブルーノ・フェルナンデスがダメ押しゴールを決めて勝利に貢献した。",
-        "ポチェッティーノ監督の下でチームは公式戦2試合連続の無失点を達成し、順位を15位へと上げて降格圏との勝ち点差を広げた。"
-      ],
-      "details": {
-        "tactics_or_numbers": "試合開始からわずか101秒でラッシュフォードが先制ゴールを記録。B・フェルナンデスがPKを外したものの、後半に追加点を奪い、守備陣はサンダーランドに枠内シュートを1本も許さずに今季2度目のクリーンシートを達成した。",
-        "quotes": "ブルーノ・フェルナンデスは「リーグ戦で勝ち点が必要だったため、直近の2試合の結果には非常に満足している」とコメント。ポチェッティーノ監督は「2026年を締めくくる最高の形で、選手やファンのためにも新年へ向けて素晴らしい勝利となった」と手応えを語った。",
-        "outlook": "マウリシオ・ポチェッティーノ監督は1月の移籍市場に向けた補強についても言及しており、チームのさらなる改善と浮上に向けた動きを急ピッチで進めている。"
-      },
-      "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
-      "published": "2026/12/31 06:30"
     }
   ]
 }
