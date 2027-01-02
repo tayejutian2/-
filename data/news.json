@@ -1,8 +1,79 @@
 {
-  "updated_at": "2027/01/02 11:20",
+  "updated_at": "2027/01/03 02:51",
   "source": "Sky Sports",
   "source_url": "https://www.skysports.com/rss/11667",
   "articles": [
+    {
+      "title_ja": "ブライトンがマンチェスター・ユナイテッドに4得点で勝利し2位へ浮上",
+      "tag": "試合結果",
+      "summary_3lines": [
+        "ブライトンがマンチェスター・ユナイテッドを相手に4ゴールを奪う快勝を収めた。",
+        "この勝利により、ブライトンはプレミアリーグの順位表で2位へと浮上した。",
+        "試合の詳細なハイライトや動画はSky Sportsの該当ページで視聴可能。"
+      ],
+      "details": {
+        "tactics_or_numbers": "ブライトンが試合を通じて4得点を記録し、勝利を収めた。",
+        "outlook": "ブライトンはこの勝利により順位を2位へ上げ、今後の戦いに弾みをつけることになった。"
+      },
+      "url": "https://www.skysports.com/watch/video/13629371/brighton-4-2-manchester-united-premier-league-highlights",
+      "published": "2027/01/03 02:15"
+    },
+    {
+      "title_ja": "マンチェスター・ユナイテッド最新情報：良好な関係がJJ・ガブリエルのレアル移籍を後押し",
+      "tag": "移籍",
+      "summary_3lines": [
+        "マンチェスター・ユナイテッド関連の最新ニュースとしてJJ・ガブリエルのレアル・マドリード移籍が伝えられています。",
+        "両クラブ間の良好な関係が今回の移籍成立に大きく貢献したと報じられています。",
+        "現在ライブブログのシステムが一時的に利用できない状態となっています。"
+      ],
+      "details": {},
+      "url": "https://www.skysports.com/football/live-blog/11667/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2027/01/03 00:00"
+    },
+    {
+      "title_ja": "マンチェスター・ユナイテッド、ブライトン戦の敗戦から得た教訓",
+      "tag": "試合結果",
+      "summary_3lines": [
+        "マンチェスター・ユナイテッドがブライトンに2対4で敗戦を喫した。",
+        "不安定な守備陣が相手の攻撃に対応できず、失望の残るパフォーマンスとなった。",
+        "スカイスポーツのダニアル・カーン氏が、この試合から見えたチームの課題を分析している。"
+      ],
+      "details": {
+        "tactics_or_numbers": "マンチェスター・ユナイテッドは試合で4失点を喫し、脆い守備陣が機能しなかった。"
+      },
+      "url": "https://www.skysports.com/watch/video/13629463/brighton-4-2-manchester-united-what-did-we-learn-from-another-disappointing-display-by-mauricio-pochettinos-side",
+      "published": "2027/01/03 02:31"
+    },
+    {
+      "title_ja": "マンチェスター・ユナイテッド、ブライトンとの撃ち合いに敗れ4失点黒星",
+      "tag": "試合結果",
+      "summary_3lines": [
+        "マンチェスター・ユナイテッドはブライトンとの打ち合いの末に2対4で敗戦を喫した。",
+        "後半一時は同点に追いつく粘りを見せたものの、終盤に突き放されリーグ戦16位に後退した。",
+        "ブライトンは勝利して暫定2位に浮上し、ファビアン・ヒュルツェラー監督の手腕が光る結果となった。"
+      ],
+      "details": {
+        "tactics_or_numbers": "試合は後半にゴールが乱発し、パスカル・ストライクのオウンゴールとブライアン・ムベウモのゴールでユナイテッドが一旦追いついたものの、ディエゴ・ゴメスとパスカル・グロスに追加点を奪われて2対4で敗れました。",
+        "quotes": "マウリシオ・ポチェッティーノ監督は選手のキャラクターや姿勢を称賛した一方で、失点シーンにおけるアグレッシブさやエネルギーの欠如に不満を示しました。",
+        "outlook": "この敗戦によりユナイテッドは得失点差で16位に後退し、連勝で高まっていた復活への期待に再び課題が突きつけられる形となりました。"
+      },
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/report/559627",
+      "published": "2027/01/02 23:15"
+    },
+    {
+      "title_ja": "マンチェスター・ユナイテッド、ブライトンとの打ち合いで敗戦",
+      "tag": "試合結果",
+      "summary_3lines": [
+        "2027年1月2日、アメリカン・エキスプレス・スタジアムでブライトンとマンチェスター・ユナイテッドが対戦した。",
+        "試合は合計6ゴールが生まれる壮絶な打ち合いとなり、ブライトンが勝利を収めた。",
+        "観客数は32,019人を記録し、現地メディアのライブブログ機能は一時利用不可となった。"
+      ],
+      "details": {
+        "tactics_or_numbers": "合計6ゴールが生まれた試合で、観客動員数は32,019人だった。"
+      },
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
+      "published": "2027/01/02 20:00"
+    },
     {
       "title_ja": "ACミランがマンチェスター・ユナイテッドのディアロ獲得へアプローチか",
       "tag": "移籍",
@@ -16,16 +87,16 @@
       "published": "2027/01/02 03:30"
     },
     {
-      "title_ja": "マンチェスター・ユナイテッド最新情報：良好な関係がJJ・ガブリエルのレアル移籍を後押し",
-      "tag": "移籍",
+      "title_ja": "1月移籍市場に向けたプレミアリーグの移籍金クイズに挑戦しよう",
+      "tag": "その他",
       "summary_3lines": [
-        "マンチェスター・ユナイテッド関連の最新ニュースとしてJJ・ガブリエルのレアル・マドリード移籍が伝えられています。",
-        "両クラブ間の良好な関係が今回の移籍成立に大きく貢献したと報じられています。",
-        "現在ライブブログのシステムが一時的に利用できない状態となっています。"
+        "プレミアリーグの移籍金にまつわる知識を試せる新しいデイリークイズが公開されました。",
+        "過去の大型補強から忘れられた移籍まで、ハイ＆ロー形式のクイズに挑戦できます。",
+        "1月の移籍期間中、毎日新しいクイズに挑戦して自分のサッカー知識を試すことが可能です。"
       ],
       "details": {},
-      "url": "https://www.skysports.com/football/live-blog/11667/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "2027/01/02 05:00"
+      "url": "https://www.skysports.com/football/live-blog/11667/13626838/football-transfer-quiz-higher-or-lower-play-our-daily-game-and-guess-which-premier-league-player-cost-more",
+      "published": "2026/12/23 00:01"
     },
     {
       "title_ja": "マンチェスター・ユナイテッド、17歳DFモハメド・シラ獲得へ向けて交渉開始か",
@@ -66,76 +137,6 @@
       "details": {},
       "url": "https://www.skysports.com/watch/video/13628950/real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-jj-gabriel",
       "published": "2027/01/01 01:13"
-    },
-    {
-      "title_ja": "マンチェスター・ユナイテッド、16歳FWガブリエルのレアル・マドリード移籍を発表",
-      "tag": "移籍",
-      "summary_3lines": [
-        "マンチェスター・ユナイテッドは16歳のJJ・ガブリエルのレアル・マドリード移籍で合意に達したことを発表した。",
-        "FIFAの規定に沿って3年契約を結び、当面はレアル・マドリードのBチームに所属する見込みとなっている。",
-        "ユナイテッド側は高額な移籍金と将来の売却時におけるセルオン条項を獲得することに成功した。"
-      ],
-      "details": {
-        "tactics_or_numbers": "16歳のJJ・ガブリエルはレアル・マドリードと3年契約を締結し、当面はBチームに合流する予定。ユナイテッドは通常のFIFAガイドラインを上回る高額な移籍金とセルオン条項を確保した。",
-        "quotes": "マンチェスター・ユナイテッドの公式声明では「JJ・ガブリエルがレアル・マドリードへの移籍で合意した。ロンドン生まれの彼は10歳でアカデミーに加入した」と述べられている。",
-        "outlook": "選手側は早期のトップチーム昇格やキャリアの加速を望んでおり、今後はレアル・マドリードの下部組織での育成を経て将来的なトップチームでの活躍を目指すことになるとみられる。"
-      },
-      "url": "https://www.skysports.com/football/news/11667/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-      "published": "2027/01/01 01:14"
-    },
-    {
-      "title_ja": "プレミアリーグの試合結果予想ゲームが新登場！順位表シミュレーターを楽しもう",
-      "tag": "その他",
-      "summary_3lines": [
-        "毎週のプレミアリーグの試合結果を予想して楽しむ新しいゲーム機能が公開されました。",
-        "テーブルカリキュレーターを使用して自分だけの予想順位表を作成し、友達と共有することが可能です。",
-        "ブログは現在利用できない状態となっており、後日改めてアクセスするよう案内されています。"
-      ],
-      "details": {},
-      "url": "https://www.skysports.com/football/live-blog/11667/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-      "published": "2027/01/01 18:30"
-    },
-    {
-      "title_ja": "ガリー・ネビルがマウリシオ・ポチェッティーノの手腕を称賛！マンチェスター・ユナイテッドの守備が改善",
-      "tag": "その他",
-      "summary_3lines": [
-        "ガリー・ネビル氏がマウリシオ・ポチェッティーノの手腕を称賛している。",
-        "ポチェッティーノ監督のもとで中盤がより堅実になったと評価された。",
-        "その結果としてマンチェスター・ユナイテッドの守備の露出が減った。"
-      ],
-      "details": {},
-      "url": "https://www.skysports.com/watch/video/13628951/gary-neville-praises-mauricio-pochettino-in-making-manchester-united-solid-in-midfield",
-      "published": "2027/01/01 01:16"
-    },
-    {
-      "title_ja": "ガリー・ネビル氏、マンチェスター・ユナイテッドの攻撃陣の脅威に警戒を促す",
-      "tag": "その他",
-      "summary_3lines": [
-        "元マンチェスター・ユナイテッドのガリー・ネビル氏が、チームの攻撃陣の脅威について他クラブに警告を発した。",
-        "マーカス・ラッシュフォードとブルーノ・フェルナンデスが直近の2試合で得点を挙げるなど好調を維持している。",
-        "ユナイテッドは直近の公式戦2試合をいずれも2-0の勝利で飾っており、攻撃力が戻りつつある。"
-      ],
-      "details": {
-        "tactics_or_numbers": "マンチェスター・ユナイテッドは直近の2試合（ノッティンガム・フォレスト戦およびサンダーランド戦）をいずれも2-0のスコアで勝利している。"
-      },
-      "url": "https://www.skysports.com/watch/video/13628948/gary-neville-warns-teams-to-be-wary-of-manchester-uniteds-attacking-threat-of-marcus-rashford-and-bruno-fernandes",
-      "published": "2027/01/01 00:54"
-    },
-    {
-      "title_ja": "ポチェッティーノ体制で蘇るマン・ユナイテッド、直近の連勝で漂う光明",
-      "tag": "試合結果",
-      "summary_3lines": [
-        "クリスマス時点で最下位に沈んでいたマンチェスター・ユナイテッドだが、直近の公式戦で2連勝を飾り順位を上げた。",
-        "マウリシオ・ポチェッティーノ監督の下で守備組織が安定し、クリスマス以降は全チームで唯一無失点を維持している。",
-        "復活を遂げたマーカス・ラッシュフォードの活躍やコビー・メイヌーの復調もあり、チームに自信が戻り始めている。"
-      ],
-      "details": {
-        "tactics_or_numbers": "クリスマス以降の2試合（ノッティンガム・フォレスト戦、サンダーランド戦）をいずれも2-0のスコアで勝利し、公式戦4試合でラッシュフォードが5得点に関与している。",
-        "quotes": "ポチェッティーノ監督は試合後、「改善への道筋は上を向いている」と語り、ラッシュフォードに対しては「最高のパフォーマンスを楽しめる場を提供しようとしている」と賛辞を送った。",
-        "outlook": "降格圏の恐怖が和らぎ危機感は薄れたものの、1月2日のブライトン戦アウェーをはじめとして厳しい日程が控えている。"
-      },
-      "url": "https://www.skysports.com/football/news/11667/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
-      "published": "2026/12/31 21:00"
     }
   ]
 }
